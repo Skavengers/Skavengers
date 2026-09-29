@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![](https://github.com/Skavengers/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/Skavengers/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/Skavengers/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/Skavengers/github-stats/blob/generated/languages.svg#gh-light-mode-only)
