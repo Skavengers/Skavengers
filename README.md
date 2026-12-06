@@ -4,7 +4,6 @@ Engineering student at ESILV (Paris La Défense, M.Eng 2029), looking for a soft
 
 ### Currently
 - [PAMI robots](https://github.com/DaVinciBot/CoupeDeRobotique_PAMI) firmware for DaVinciBot's Eurobot 2027 team (C++, PlatformIO, Teensy)
-- [Kroscopes](https://github.com/Skavengers/kroscopes): a Krosmaga stats tracker that reads the game screen passively (Python, OpenCV, OCR)
 - Contributing to a [deck builder](https://github.com/xairon/wakfu_deck_builder) for the Wakfu trading card game
 
 ### Selected work
