@@ -10,7 +10,6 @@ Engineering student at ESILV (Paris La Défense, M.Eng 2029), looking for a soft
 ### Selected work
 | Project | What | Stack |
 | --- | --- | --- |
-| [Kroscopes](https://github.com/Skavengers/kroscopes) | Krosmaga stats tracker based on screen capture and OCR | Python, OpenCV, SQLite, Streamlit |
 | [PAMI robots](https://github.com/DaVinciBot/CoupeDeRobotique_PAMI) | Embedded code for small autonomous robots, French Robotics Cup (Eurobot) | C++, PlatformIO, Teensy |
 | Scan Review ([front](https://github.com/Skavengers/ScanReview-frontend) · [back](https://github.com/Skavengers/ScanReview-backend)) | Social platform to review Asian graphic novels | MongoDB, Express, React, Node.js |
 | [Wakfu deck builder](https://wakfu-deck-builder.vercel.app) | Deck builder for the Wakfu TCG; my [pull request](https://github.com/xairon/wakfu_deck_builder/pulls?q=is%3Apr+author%3ASkavengers) adds public collection sharing | JavaScript, HTML |
